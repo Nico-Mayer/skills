@@ -87,6 +87,19 @@
         "references/video-recording.md": "sha256:1c800b897824cb54394c34265d8ebffdbb530adfc8d612c5d798b667a1799f48"
       }
     },
+    "ponytail": {
+      "source": "https://github.com/dietrichgebert/ponytail/.openclaw/skills/ponytail",
+      "type": "github-subdir",
+      "installed_at": "2026-11-02T23:59:20.8938859+01:00",
+      "repo_url": "https://github.com/dietrichgebert/ponytail.git",
+      "subdir": ".openclaw/skills/ponytail",
+      "version": "96608e0",
+      "tree_hash": "ca648cc21c16aeeea58035ddc1455f5bd63de5b5",
+      "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+      "file_hashes": {
+        "SKILL.md": "sha256:3868c7aa7cc721b7391a6a136ce609bc1e08a2b29d393fe2e637297d8d45f379"
+      }
+    },
     "ponytail-audit": {
       "source": "https://github.com/DietrichGebert/ponytail/.openclaw/skills/ponytail-audit",
       "type": "github-subdir",
