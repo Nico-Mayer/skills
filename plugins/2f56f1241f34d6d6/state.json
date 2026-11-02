@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "bindings": {
+    "slint": {
+      "claude": {
+        "applied": {
+          "intent": "c7e1ee0240d3170d5d11fbcab18386702faaf09ea14c758065de3544f247c216",
+          "store": "[\"claude\",\"C:\\\\Users\\\\nico\\\\.claude\",\"\",\"C:\\\\Users\\\\nico\\\\projects\\\\personal\\\\dango-launcher\"]",
+          "binding": {
+            "commit": "d68574f61921630dd0a9eac33302f443cacea8eb",
+            "components": [
+              "lspServers",
+              "mcpServers",
+              "skills"
+            ],
+            "id": "slint@skillshare-slint-bd0fa8f9f4e70b44",
+            "source": "https://github.com/slint-ui/ai-plugins.git",
+            "plugin": "slint",
+            "digest": "21a9ac443f98d4b41787313f42de530954f26e3bdf3468a0349b1b479a9d9a3d",
+            "version": "1.18.1"
+          }
+        }
+      }
+    }
+  },
+  "versions": {
+    "slint": {
+      "intent": "c7e1ee0240d3170d5d11fbcab18386702faaf09ea14c758065de3544f247c216",
+      "version": "1.18.1"
+    }
+  }
+}

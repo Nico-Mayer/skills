@@ -1,0 +1,19 @@
+{
+  "name": "skillshare-slint-bd0fa8f9f4e70b44",
+  "owner": {
+    "name": "skillshare"
+  },
+  "plugins": [
+    {
+      "category": "Productivity",
+      "description": "Enhances Claude's ability to work with, debug, and build Slint GUI applications",
+      "name": "slint",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": "./content",
+      "version": "1.18.1"
+    }
+  ]
+}

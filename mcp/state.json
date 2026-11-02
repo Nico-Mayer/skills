@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": {
+    "4d16d739baa3d881114b938f29ecab0d09309bac4e99d83f49516a42c676f157": {
+      "owner": "C:\\Users\\nico\\projects\\personal\\dango-launcher\\.skillshare\\config.yaml",
+      "target": "claude",
+      "path": "C:\\Users\\nico\\projects\\personal\\dango-launcher\\.mcp.json",
+      "name": "dango-ui",
+      "hash": "ea9e9dddbc1f8f605facab35b337b854d340abee90ff770ea23821a03bb0ce49",
+      "root": "C:\\Users\\nico\\projects\\personal\\dango-launcher"
+    }
+  }
+}
