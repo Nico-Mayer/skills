@@ -90,7 +90,7 @@
     "ponytail": {
       "source": "https://github.com/dietrichgebert/ponytail/.openclaw/skills/ponytail",
       "type": "github-subdir",
-      "installed_at": "2026-11-02T23:59:20.8938859+01:00",
+      "installed_at": "2026-11-03T14:52:10.3801836+01:00",
       "repo_url": "https://github.com/dietrichgebert/ponytail.git",
       "subdir": ".openclaw/skills/ponytail",
       "version": "96608e0",

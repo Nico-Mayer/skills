@@ -1,11 +1,11 @@
 ---
-name: subagent-review
+name: subagent-code-review
 description: >-
   Checks for the availability of ponytail-review and delegates independent code reviews to an isolated subagent with minimal change context, returning actionable findings to the parent agent.
 pattern: reviewer
 category: quality
 ---
-# Subagent Review
+# Subagent Code Review
 
 ## Steps
 
